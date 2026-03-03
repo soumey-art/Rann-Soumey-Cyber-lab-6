@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Exercises</title>
+
+    <!-- DaisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-base-200 min-h-screen p-6">
+
+<div class="max-w-4xl mx-auto space-y-6">
+
+    <h1 class="text-3xl font-bold text-center">JavaScript Exercises</h1>
+
+    <!-- 1️⃣ Leap Year -->
+    <div class="card bg-base-100 shadow-xl p-6">
+        <h2 class="card-title mb-4">Leap Year Checker</h2>
+
+        <input type="number" id="yearInput"
+               placeholder="Enter a year"
+               class="input input-bordered w-full mb-3">
+
+        <button class="btn btn-primary w-full"
+                onclick="checkLeapYear()">Check</button>
+
+        <p class="mt-3 font-semibold" id="leapResult"></p>
+    </div>
+
+
+    <!-- 2️⃣ Join Array -->
+    <div class="card bg-base-100 shadow-xl p-6">
+        <h2 class="card-title mb-4">Join Array Elements</h2>
+
+        <button class="btn btn-secondary w-full"
+                onclick="joinArray()">Join Colors</button>
+
+        <p class="mt-3 font-semibold" id="arrayResult"></p>
+    </div>
+
+
+    <!-- 3️⃣ Greeting -->
+    <div class="card bg-base-100 shadow-xl p-6">
+        <h2 class="card-title mb-4">Greeting According to Current Time</h2>
+
+        <button class="btn btn-accent w-full"
+                onclick="greet()">Show Greeting</button>
+
+        <p class="mt-3 font-semibold" id="greetResult"></p>
+    </div>
+
+
+    <!-- 4️⃣ Caesar Cipher -->
+    <div class="card bg-base-100 shadow-xl p-6">
+        <h2 class="card-title mb-4">Caesar Cipher</h2>
+
+        <input type="text" id="cipherText"
+               placeholder="Enter text"
+               class="input input-bordered w-full mb-3">
+
+        <input type="number" id="shift"
+               placeholder="Enter shift (1-25)"
+               class="input input-bordered w-full mb-3">
+
+        <div class="flex gap-3">
+            <button class="btn btn-primary w-1/2"
+                    onclick="encrypt()">Encrypt</button>
+
+            <button class="btn btn-outline w-1/2"
+                    onclick="decrypt()">Decrypt</button>
+        </div>
+
+        <div class="mt-4">
+            <p class="font-semibold">Result:</p>
+            <div class="bg-base-200 p-3 rounded-lg">
+                <span id="cipherResult"></span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
